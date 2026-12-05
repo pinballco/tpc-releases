@@ -1,7 +1,7 @@
 {
-  "version": "0.8.135",
-  "url": "https://github.com/wvitamins/tpc-releases/releases/download/v0.8.135/TPC-Setup-0.8.135.exe",
-  "sha256": "b62f98e901635226ca4009d6a443914504b18072bd985f290ca4e0e2a429d5f6",
-  "notes": "TPC 0.8.135",
-  "publishedAt": "2026-12-05T16:39:35Z"
+  "version": "0.8.136",
+  "url": "https://github.com/wvitamins/tpc-releases/releases/download/v0.8.136/TPC-Setup-0.8.136.exe",
+  "sha256": "354fe867d9a91e17b928a82567a930e0a1ac653c3b412530ffeddb649a497ea4",
+  "notes": "TPC 0.8.136",
+  "publishedAt": "2026-12-05T17:02:22Z"
 }
