@@ -1,7 +1,7 @@
 {
-  "version": "0.8.265",
-  "url": "https://github.com/pinballco/tpc-releases/releases/download/v0.8.265/TPC-Setup-0.8.265.exe",
-  "sha256": "6c571afbbf149958e93914a0db09a1be9b4c79729ec3c25d80c6a52b46806ef0",
-  "notes": "TPC 0.8.265",
-  "publishedAt": "2026-12-27T15:18:57Z"
+  "version": "0.8.266",
+  "url": "https://github.com/pinballco/tpc-releases/releases/download/v0.8.266/TPC-Setup-0.8.266.exe",
+  "sha256": "a7cc54583043b64172456f796182eee0d0391758c65e9d1f9bc1e4a99bce0d20",
+  "notes": "TPC 0.8.266",
+  "publishedAt": "2026-12-27T15:56:44Z"
 }
