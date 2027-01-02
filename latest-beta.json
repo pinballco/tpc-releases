@@ -3,5 +3,307 @@
   "url": "https://github.com/pinballco/tpc-releases/releases/download/v0.8.345/TPC-Setup-0.8.345.exe",
   "sha256": "b782b90615b688eceb2cc83879830ca072089c24cae3c683b43e7675d15fb707",
   "notes": "TPC 0.8.345",
-  "publishedAt": "2026-12-31T03:45:55Z"
+  "publishedAt": "2026-12-31T03:45:55Z",
+  "releases": [
+    {
+      "version": "0.8.345",
+      "promotedAt": "2026-12-31T03:45:55Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.339",
+      "promotedAt": "2026-12-30T13:47:17Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.239",
+      "promotedAt": "2026-12-26T10:16:11Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.237",
+      "promotedAt": "2026-12-24T13:36:53Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.219",
+      "promotedAt": "2026-12-18T21:31:41Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.218",
+      "promotedAt": "2026-12-18T17:16:52Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.217",
+      "promotedAt": "2026-12-18T16:06:34Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.211",
+      "promotedAt": "2026-12-17T19:12:28Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.205",
+      "promotedAt": "2026-12-16T15:13:56Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.204",
+      "promotedAt": "2026-12-16T14:36:53Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.170",
+      "promotedAt": "2026-12-10T02:02:52Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.169",
+      "promotedAt": "2026-12-10T01:13:34Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.166",
+      "promotedAt": "2026-12-09T12:41:31Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.160",
+      "promotedAt": "2026-12-08T12:52:12Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.128",
+      "promotedAt": "2026-12-05T00:01:19Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.126",
+      "promotedAt": "2026-12-04T19:33:30Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.125",
+      "promotedAt": "2026-12-04T18:51:19Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.124",
+      "promotedAt": "2026-12-04T18:32:18Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.121",
+      "promotedAt": "2026-12-04T00:27:42Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.118",
+      "promotedAt": "2026-12-03T16:10:35Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.117",
+      "promotedAt": "2026-12-03T01:58:18Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.116",
+      "promotedAt": "2026-12-03T00:02:21Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.115",
+      "promotedAt": "2026-12-02T23:52:40Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.114",
+      "promotedAt": "2026-12-02T20:01:25Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.113",
+      "promotedAt": "2026-12-02T15:36:50Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.112",
+      "promotedAt": "2026-12-02T13:01:43Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.111",
+      "promotedAt": "2026-12-01T23:30:39Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.110",
+      "promotedAt": "2026-12-01T23:06:55Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.109",
+      "promotedAt": "2026-12-01T20:56:10Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.108",
+      "promotedAt": "2026-12-01T19:34:01Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.107",
+      "promotedAt": "2026-12-01T16:47:02Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.87",
+      "promotedAt": "2026-11-29T20:32:39Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.86",
+      "promotedAt": "2026-11-29T16:27:54Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.85",
+      "promotedAt": "2026-11-29T14:53:45Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.84",
+      "promotedAt": "2026-11-29T03:32:20Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.83",
+      "promotedAt": "2026-11-29T01:58:31Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.81",
+      "promotedAt": "2026-11-28T21:26:13Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.80",
+      "promotedAt": "2026-11-28T19:07:31Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.79",
+      "promotedAt": "2026-11-28T16:44:38Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.78",
+      "promotedAt": "2026-11-27T18:36:06Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.77",
+      "promotedAt": "2026-11-27T16:48:20Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.76",
+      "promotedAt": "2026-11-27T14:58:52Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.74",
+      "promotedAt": "2026-11-25T23:29:01Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.73",
+      "promotedAt": "2026-11-25T19:41:23Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.72",
+      "promotedAt": "2026-11-25T17:52:01Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.71",
+      "promotedAt": "2026-11-25T17:06:15Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.70",
+      "promotedAt": "2026-11-25T11:44:31Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.59",
+      "promotedAt": "2026-11-24T00:30:44Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.55",
+      "promotedAt": "2026-11-23T20:23:24Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.52",
+      "promotedAt": "2026-11-23T16:12:04Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.51",
+      "promotedAt": "2026-11-23T15:51:56Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.50",
+      "promotedAt": "2026-11-23T15:38:37Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.49",
+      "promotedAt": "2026-11-23T14:35:38Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.48",
+      "promotedAt": "2026-11-23T01:26:24Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.47",
+      "promotedAt": "2026-11-22T21:31:24Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.46",
+      "promotedAt": "2026-11-22T19:55:37Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.45",
+      "promotedAt": "2026-11-22T19:28:41Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.44",
+      "promotedAt": "2026-11-22T18:45:05Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.43",
+      "promotedAt": "2026-11-22T18:00:00Z",
+      "urgent": false
+    },
+    {
+      "version": "0.8.42",
+      "promotedAt": "2026-11-22T16:30:18Z",
+      "urgent": false
+    }
+  ]
 }
